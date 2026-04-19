@@ -60,34 +60,34 @@ export default function AshazPortfolio() {
 
   const theme = darkMode
     ? {
-        page: "bg-[#030706] text-[#d7ffe9]",
-        panel: "bg-black/50 border-[#00ff85]/20",
-        soft: "bg-[#06100c]/80 border-[#00ff85]/20",
-        text: "text-[#9ddbb9]",
-        muted: "text-[#5f9a79]",
-        accent: "text-[#00ff85]",
-        buttonPrimary: "bg-[#00ff85] text-black hover:bg-[#6bffb5]",
-        buttonSecondary: "border-[#00ff85]/35 text-[#d7ffe9] hover:bg-[#00ff85]/10",
-        nav: "bg-black/70 border-[#00ff85]/20",
-        grid: "linear-gradient(rgba(0,255,133,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(0,255,133,0.08) 1px, transparent 1px)",
+        page: "bg-[#070303] text-[#ffd7d7]",
+        panel: "bg-black/50 border-[#ff2a2a]/20",
+        soft: "bg-[#100606]/80 border-[#ff2a2a]/20",
+        text: "text-[#ff9d9d]",
+        muted: "text-[#9a5f5f]",
+        accent: "text-[#ff2a2a]",
+        buttonPrimary: "bg-[#ff2a2a] text-black hover:bg-[#ff6b6b]",
+        buttonSecondary: "border-[#ff2a2a]/35 text-[#ffd7d7] hover:bg-[#ff2a2a]/10",
+        nav: "bg-black/70 border-[#ff2a2a]/20",
+        grid: "linear-gradient(rgba(255,42,42,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,42,42,0.08) 1px, transparent 1px)",
       }
     : {
-        page: "bg-[#f2fff8] text-[#062413]",
-        panel: "bg-white/85 border-[#0a9f58]/20",
-        soft: "bg-white border-[#0a9f58]/20",
-        text: "text-[#1f5d3d]",
-        muted: "text-[#4d8b69]",
-        accent: "text-[#0a9f58]",
-        buttonPrimary: "bg-[#062413] text-[#d7ffe9] hover:bg-[#0a3a22]",
-        buttonSecondary: "border-[#0a9f58]/35 text-[#062413] hover:bg-[#0a9f58]/10",
-        nav: "bg-white/80 border-[#0a9f58]/20",
-        grid: "linear-gradient(rgba(10,159,88,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(10,159,88,0.08) 1px, transparent 1px)",
+        page: "bg-[#fff2f2] text-[#240606]",
+        panel: "bg-white/85 border-[#9f0a0a]/20",
+        soft: "bg-white border-[#9f0a0a]/20",
+        text: "text-[#5d1f1f]",
+        muted: "text-[#8b4d4d]",
+        accent: "text-[#9f0a0a]",
+        buttonPrimary: "bg-[#240606] text-[#ffd7d7] hover:bg-[#3a0a0a]",
+        buttonSecondary: "border-[#9f0a0a]/35 text-[#240606] hover:bg-[#9f0a0a]/10",
+        nav: "bg-white/80 border-[#9f0a0a]/20",
+        grid: "linear-gradient(rgba(159,10,10,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(159,10,10,0.08) 1px, transparent 1px)",
       };
 
   return (
     <div className={`relative min-h-screen overflow-x-hidden font-mono ${theme.page} transition-colors duration-300`}>
       <div className="pointer-events-none absolute inset-0 opacity-70" style={{ backgroundImage: theme.grid, backgroundSize: "36px 36px" }} />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(0,255,133,0.14),transparent_28%),radial-gradient(circle_at_bottom_right,rgba(0,255,133,0.10),transparent_22%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,42,42,0.14),transparent_28%),radial-gradient(circle_at_bottom_right,rgba(255,42,42,0.10),transparent_22%)]" />
       <div className="pointer-events-none absolute inset-0 opacity-[0.06] [background:repeating-linear-gradient(to_bottom,transparent,transparent_2px,rgba(255,255,255,0.4)_3px)]" />
 
       <header className={`sticky top-0 z-50 border-b backdrop-blur-xl ${theme.nav}`}>
@@ -160,7 +160,7 @@ export default function AshazPortfolio() {
             </p>
             <h1 className="max-w-3xl text-4xl font-bold leading-tight sm:text-5xl lg:text-7xl">
               <span className="block">Initializing</span>
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#00ff85] via-[#a5ffd1] to-[#00ff85] drop-shadow-[0_0_18px_rgba(0,255,133,0.45)]">
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#ff2a2a] via-[#ffb3b3] to-[#ff2a2a] drop-shadow-[0_0_18px_rgba(255,42,42,0.45)]">
                 hacker portfolio
               </span>
             </h1>
@@ -197,17 +197,17 @@ export default function AshazPortfolio() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="relative"
           >
-            <div className={`rounded-[2rem] border p-4 shadow-[0_0_40px_rgba(0,255,133,0.08)] backdrop-blur-xl ${theme.panel}`}>
+            <div className={`rounded-[2rem] border p-4 shadow-[0_0_40px_rgba(255,42,42,0.10)] backdrop-blur-xl ${theme.panel}`}>
               <div className={`rounded-[1.5rem] border p-6 ${theme.soft}`}>
                 <div className="mb-6 flex items-center gap-3">
-                  <div className="h-3 w-3 rounded-full bg-[#00ff85] shadow-[0_0_12px_#00ff85]" />
-                  <div className="h-3 w-3 rounded-full bg-[#87ffbf]" />
-                  <div className="h-3 w-3 rounded-full bg-[#c7ffe1]" />
+                  <div className="h-3 w-3 rounded-full bg-[#ff2a2a] shadow-[0_0_12px_#ff2a2a]" />
+                  <div className="h-3 w-3 rounded-full bg-[#ff8a8a]" />
+                  <div className="h-3 w-3 rounded-full bg-[#ffd1d1]" />
                   <span className={`ml-3 text-xs uppercase tracking-[0.25em] ${theme.muted}`}>secure_terminal</span>
                 </div>
 
                 <div className="grid gap-6 md:grid-cols-[180px_1fr] md:items-center">
-                  <div className="mx-auto h-44 w-44 overflow-hidden rounded-[1.5rem] border border-[#00ff85]/30 bg-black">
+                  <div className="mx-auto h-44 w-44 overflow-hidden rounded-[1.5rem] border border-[#ff2a2a]/30 bg-black">
                     <img src={profileImage} alt="Ashaz Shakeel" className="h-full w-full object-cover" />
                   </div>
 
@@ -271,6 +271,12 @@ export default function AshazPortfolio() {
                 forensic investigation workflows, secure systems, networking tasks, or modern web projects.
                 My goal is to bring both precision and creativity into every build.
               </p>
+              <p className={`mt-6 text-base leading-8 sm:text-lg ${theme.text}`}>
+                Alongside my technical background, I have strong sales and customer-facing experience. As a Technology Product Advisor at Virgin Megastore, I worked with Ultrahuman products where I consistently exceeded sales targets (achieving up to 200% of targets). I actively engaged customers, handled objections, and converted interest into sales through clear communication and product demonstrations.
+              </p>
+              <p className={`mt-6 text-base leading-8 sm:text-lg ${theme.text}`}>
+                I educated customers on biometric tracking, data privacy, and device functionality, building trust and improving purchase decisions. This experience strengthened my ability to combine technical knowledge with real-world business impact, making me effective in both technical and commercial environments.
+              </p>
             </motion.div>
           </div>
         </section>
@@ -302,11 +308,11 @@ export default function AshazPortfolio() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: index * 0.08 }}
-                  className={`group overflow-hidden rounded-[2rem] border backdrop-blur-xl transition hover:-translate-y-1 hover:shadow-[0_0_28px_rgba(0,255,133,0.08)] ${theme.panel}`}
+                  className={`group overflow-hidden rounded-[2rem] border backdrop-blur-xl transition hover:-translate-y-1 hover:shadow-[0_0_28px_rgba(255,42,42,0.12)] ${theme.panel}`}
                 >
-                  <div className="border-b border-[#00ff85]/15 p-6">
+                  <div className="border-b border-[#ff2a2a]/15 p-6">
                     <div className="flex items-center justify-between">
-                      <div className="rounded-2xl border border-[#00ff85]/20 bg-[#00ff85]/10 p-3">
+                      <div className="rounded-2xl border border-[#ff2a2a]/20 bg-[#ff2a2a]/10 p-3">
                         <Icon size={24} className={theme.accent} />
                       </div>
                       <ExternalLink size={18} className={theme.muted} />
